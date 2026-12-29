@@ -1,0 +1,10 @@
+:root { --bg:#0d1117; --card:#161b22; --text:#e6edf3; --accent:#9d4edd }
+* { box-sizing:border-box }
+body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--text) }
+header { text-align:center; padding:2rem 1rem; background:linear-gradient(90deg,#e63946,#7b2cbf,#1d4ed8) }
+main { display:grid; gap:1rem; padding:1rem; max-width:900px; margin:auto; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)) }
+section { background:var(--card); padding:1rem; border-radius:12px; border:1px solid #30363d; min-width:0 }
+input, textarea, button { font:inherit; padding:.5rem; border-radius:8px; border:1px solid #30363d; background:var(--bg); color:var(--text) }
+input:not([type=number]), textarea { width:100% }
+button { background:var(--accent); cursor:pointer }
+pre { white-space:pre-wrap; word-break:break-all }
