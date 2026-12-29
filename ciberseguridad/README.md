@@ -17,3 +17,10 @@ python3 -m unittest discover tests
 
 Las reglas son didácticas: puede haber falsos positivos y ataques que se escapen.
 Las muestras usan direcciones reservadas para documentación.
+
+## Severidad en el Mini SOC web
+| Nivel | Significado |
+|---|---|
+| CRÍTICA | Fuerza bruta seguida de un acceso conseguido |
+| ALTA | Ataque web que recibió respuesta 2xx: hay que comprobar si funcionó |
+| MEDIA | Intento sin éxito aparente (bloqueado, redirigido, error o solo fallos SSH) |

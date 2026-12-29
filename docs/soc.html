@@ -8,14 +8,33 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><h1>🛡️ Mini SOC</h1><p>Analiza logs de SSH y web. Nada sale de tu navegador.</p></header>
-<main class="ancho">
-<section>
-  <a href="index.html">← Herramientas</a>
-  <p><input type="file" id="file" aria-label="Archivo de log"> <button id="demo">Probar con un ejemplo</button></p>
-  <textarea id="log" rows="8" aria-label="Log"></textarea>
-  <h2 id="resumen"></h2>
-  <table><thead><tr><th>Severidad</th><th>IP</th><th>Ataque</th><th>Detalle</th></tr></thead><tbody id="rows"></tbody></table>
+<nav><div class="wrap"><a class="brand" href="index.html">&gt;_ toolkit</a><div class="links"><a href="index.html" >Herramientas</a><a href="soc.html" aria-current="page">Mini SOC</a></div></div></nav>
+<header class="hero wrap"><h1>Mini SOC</h1><p class="muted">Pega o arrastra un auth.log o access.log. Nada sale de tu navegador.</p></header>
+<main class="wrap">
+<section class="card drop" id="drop">
+  <textarea id="log" rows="7" placeholder="Pega aquí el log o suelta un archivo" aria-label="Log"></textarea>
+  <div class="row">
+    <button class="primary" id="demo">Cargar ejemplo</button>
+    <input type="file" id="file" aria-label="Archivo de log">
+    <button id="clear">Limpiar</button>
+  </div>
+  <p class="tip" id="info">Sin datos todavía.</p>
+</section>
+<div class="stats">
+  <div class="stat CRÍTICA"><b id="nc">0</b><span>Críticas</span></div>
+  <div class="stat ALTA"><b id="na">0</b><span>Altas</span></div>
+  <div class="stat MEDIA"><b id="nm">0</b><span>Medias</span></div>
+  <div class="stat IPS"><b id="ni">0</b><span>IPs implicadas</span></div>
+</div>
+<section class="card hidden" id="topbox"><h2>IPs más activas (eventos)</h2><div id="top"></div></section>
+<section class="card">
+  <h2>Alertas</h2>
+  <div class="row">
+    <select id="sev" aria-label="Severidad"><option value="">Todas</option><option>CRÍTICA</option><option>ALTA</option><option>MEDIA</option></select>
+    <input type="search" id="q" placeholder="Filtrar por IP o ataque" aria-label="Filtrar">
+    <button id="csv">Exportar CSV</button>
+  </div>
+  <div id="list"></div>
 </section>
 </main>
 <script type="module" src="js/soc-ui.js"></script>
