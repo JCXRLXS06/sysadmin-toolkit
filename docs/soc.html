@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>Mini SOC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>🛡️ Mini SOC</h1><p>Analiza logs de SSH y web. Nada sale de tu navegador.</p></header>
+<main class="ancho">
+<section>
+  <a href="index.html">← Herramientas</a>
+  <p><input type="file" id="file" aria-label="Archivo de log"> <button id="demo">Probar con un ejemplo</button></p>
+  <textarea id="log" rows="8" aria-label="Log"></textarea>
+  <h2 id="resumen"></h2>
+  <table><thead><tr><th>Severidad</th><th>IP</th><th>Ataque</th><th>Detalle</th></tr></thead><tbody id="rows"></tbody></table>
+</section>
+</main>
+<script type="module" src="js/soc-ui.js"></script>
+</body>
+</html>

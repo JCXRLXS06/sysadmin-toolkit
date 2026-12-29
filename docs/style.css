@@ -8,3 +8,8 @@ input, textarea, button { font:inherit; padding:.5rem; border-radius:8px; border
 input:not([type=number]), textarea { width:100% }
 button { background:var(--accent); cursor:pointer }
 pre { white-space:pre-wrap; word-break:break-all }
+a { color:#c77dff }
+.ancho { display:block }
+table { width:100%; border-collapse:collapse; table-layout:fixed; word-break:break-all }
+th, td { text-align:left; padding:.4rem; border-bottom:1px solid #30363d }
+tr.critica { background:#5c1a20 }
